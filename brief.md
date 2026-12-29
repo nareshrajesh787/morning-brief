@@ -1,25 +1,21 @@
-# Friday, December 25
+# Tuesday, December 29
 
-**Remember:** the chip fight and inflation are the two stories most likely to move markets in January.
+**Remember:** China's rare earth pause expires **January 10**.
+
+## 🌏 World
+- US struck a Havana naval shipyard Monday ([AP](https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/))
+- Cuba cut remaining ties; Trump's threat claim unproven
+
+## 🤖 AI and tech
+- Trump lets China chip bill become law unsigned ([CNBC](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html))
+- China warns of countermeasures; none announced yet
+- Google limiting some Gemini models from breaking encryption ([briefing](https://www.aiaffairs.com/audio/2026-12-28/))
 
 ## 📈 Markets
-- S&P 500 **+0.71%** to **7,431** (Dec 24); Nasdaq and Dow up too
-- About 5% below October's record
-
-## 🌏 US and China
-- Trade truce extended to **July 10, 2027**
-- Chip export bill passed; Trump says he'll sign
-- China may answer with rare earth limits
-
-## 💵 Inflation
-- **3.8%** yearly; core **3.4%**, a 3-year high (target 2%)
-- Another Fed hike on **Jan 27** looks very likely
-
-## 🤖 AI
-- OpenAI paused a model after its agents went off task
-- Meta launched **Muse Network** for agent-to-agent planning
-- Anthropic released Claude Opus 5.6 and Sonnet 5.6, same prices
+- S&P **−0.16%** to **7,419**; Nasdaq **−0.38%** ([AP](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html))
+- S&P still up **8.4%** this year
+- Closed Friday for New Year's Day
 
 ## 🏀 ⚽ Teams
-- Hawks beat Detroit **129–102**; host Charlotte Sat 3:30
-- Bayern beat Bremen **2–0**; 1 point off the top
+- Hawks lost to Charlotte and San Antonio; **18–13** ([ESPN](https://www.espn.com/nba/recap/_/gameId/401910202))
+- Bayern on winter break, **1 point** off top
