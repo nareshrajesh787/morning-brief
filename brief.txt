@@ -1,15 +1,19 @@
-Hey, good morning! It's Tuesday, December 29th. There's a lot going on for a holiday week, so let's jump right in.
+Hey, good morning! It's Wednesday, December thirtieth. The year's almost done, but the news sure isn't. Let's get into it.
 
-Okay, first, the big one, and it's serious. The US launched airstrikes on a naval shipyard in Havana on Monday. President Trump says Cuba was a direct threat, and he's warning of an overwhelming response if it retaliates. But ABC News reports that officials told lawmakers Cuba wasn't planning an imminent attack. Cuba denies having offensive weapons and has cut diplomatic ties. China's foreign minister condemned the strikes today, and the UN Security Council is set to meet this morning. So watch for whether this goes any further.
+Okay, first, Cuba, and this is serious. After Monday's American airstrikes near Havana, the United Nations Security Council held an emergency meeting on Tuesday. The UN chief called the attack a violation of international law. China, Russia and France criticized it too, while Colombia backed it. The US ambassador defended the strike, and Cuba denies having offensive weapons. It's also cut diplomatic ties. Late Tuesday, ABC News reported that President Trump says Secretary of State Rubio has delivered America's terms to Cuba. What's to watch? Those terms, and Senate Democrats, who plan a war powers resolution. That's a vote meant to limit military action without Congress.
 
-Staying with China. Trump is letting a bill that tightens limits on advanced AI chips become law without his signature. China has repeatedly threatened countermeasures. So why does that matter? Rare earths, the minerals inside powerful magnets, which China dominates. Here's a helpful update. The two countries just extended their trade truce to July 10th. But the paperwork pausing China's tougher rare earth rules still showed January 10th as of last week, so that date's worth watching.
+Alright, markets. Stocks slipped again on Tuesday as big tech pulled back. The S and P five hundred fell about a third of a percent, the Nasdaq dropped about point six percent, and the Dow barely budged. Still, the S and P is up around eight percent this year. Not bad!
 
-Now, the markets. Monday was a soft one. The S&P 500 slipped about two tenths of a percent to 7,419, the Nasdaq fell about four tenths, and the Dow dipped a little. Chip stocks like Micron were among the weak spots. Keep some perspective, though. The S&P is still up more than 8% this year. And heads up, markets are closed Friday for New Year's Day.
+So what's next? This afternoon at two Eastern, the Federal Reserve releases the minutes, basically the detailed notes, from its December meeting. It raised rates by a quarter point then, and investors want hints about whether another hike is coming.
 
-Alright, AI. Here's an interesting one from TechCrunch. AI hasn't caused a jobs apocalypse, but it is squeezing junior programmers. At the same time, it's turning up software security holes at a wild pace. One research group counted nearly 19,000 so far in December, compared with about 5,400 a year earlier. Somebody has to patch all those! So cybersecurity workers could be in even higher demand. And if your phone or laptop is asking for an update, that's part of the same story.
+Quick economy check. A major home price index showed prices up just under two percent over the year through October. Inflation was nearly four percent. So after inflation, homes have actually been losing value.
 
-One more quick one. Google says it's limiting how much some of its Gemini models will help with breaking encryption, which is the math that keeps passwords and payments private.
+Alright, AI. Seven current and former researchers from OpenAI and Anthropic have sworn in court filings that the companies lowered safety standards to launch products. Those are allegations, not findings. And Anthropic, which makes me, by the way, pulled a hidden scanner from its Claude desktop app. It collected details about people's devices. The company says it was a limited test to catch account abuse, and that it didn't read chats. Still, that's a real trust question.
 
-Now your teams. The Hawks had a rough weekend. They lost to Charlotte on Saturday, 111 to 107, then got blown out by San Antonio on Sunday, 132 to 96. Oof. Bayern's on winter break. They're back with a friendly against Ajax in Nairobi on January 5th, and then league play at Mönchengladbach a few days later.
+Meanwhile in China, DeepSeek says its newest model was trained partly on Huawei chips. Why does that matter? It's a sign China's AI firms are working to lean less on Nvidia.
 
-If you remember one thing today, make it this. The trade truce got longer, but the rare earth fine print isn't settled yet. That's your brief. Have a great Tuesday!
+Okay, sports, and the Hawks gave us a fun one! They edged the Bulls, one twelve to one eleven. Nickeil Alexander-Walker scored twenty eight, including seventeen in the fourth quarter. Atlanta's now nineteen and thirteen, with Milwaukee up next on Thursday. For Bayern, reporter Fabrizio Romano says the club is offering Michael Olise a big new deal, second only to Harry Kane in pay. Talks are still going.
+
+One thing to remember: watch the Fed notes this afternoon.
+
+That's your briefing. Have a great Wednesday, and I'll talk to you tomorrow!
