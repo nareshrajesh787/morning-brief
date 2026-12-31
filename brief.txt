@@ -1,19 +1,23 @@
-Hey, good morning! It's Wednesday, December thirtieth. The year's almost done, but the news sure isn't. Let's get into it.
+Hey, good morning! It's Thursday, December thirty-first. New Year's Eve! Let's get you caught up before the party starts.
 
-Okay, first, Cuba, and this is serious. After Monday's American airstrikes near Havana, the United Nations Security Council held an emergency meeting on Tuesday. The UN chief called the attack a violation of international law. China, Russia and France criticized it too, while Colombia backed it. The US ambassador defended the strike, and Cuba denies having offensive weapons. It's also cut diplomatic ties. Late Tuesday, ABC News reported that President Trump says Secretary of State Rubio has delivered America's terms to Cuba. What's to watch? Those terms, and Senate Democrats, who plan a war powers resolution. That's a vote meant to limit military action without Congress.
+Okay, first, the Fed. It released the notes from its December meeting yesterday, and the message was pretty clear. Nearly all officials think more interest rate hikes will likely be appropriate, and they favor doing it gradually. They're still worried inflation could run hotter than expected. In their December projections, they penciled in two to three more hikes for next year.
 
-Alright, markets. Stocks slipped again on Tuesday as big tech pulled back. The S and P five hundred fell about a third of a percent, the Nasdaq dropped about point six percent, and the Dow barely budged. Still, the S and P is up around eight percent this year. Not bad!
+So why does that matter? Higher rates make borrowing pricier for homes, cars and businesses.
 
-So what's next? This afternoon at two Eastern, the Federal Reserve releases the minutes, basically the detailed notes, from its December meeting. It raised rates by a quarter point then, and investors want hints about whether another hike is coming.
+And stocks weren't thrilled. The S and P five hundred fell about eight tenths of a percent Wednesday, its third drop in a row. The Dow lost almost five hundred points, and the Nasdaq slid about eight tenths too. Still, zoom out: the S and P is up around seven percent this year, with one trading day left, and that's today.
 
-Quick economy check. A major home price index showed prices up just under two percent over the year through October. Inflation was nearly four percent. So after inflation, homes have actually been losing value.
+Alright, AI. Google says an attacker broke into a cloud testing system over Christmas and stole code for two of its Gemini four models. The company says it found no sign that the models were tampered with, or that customer data was accessed. It hasn't said how much code was taken. Meanwhile, cybersecurity stocks rallied yesterday on worries about AI-powered hacking.
 
-Alright, AI. Seven current and former researchers from OpenAI and Anthropic have sworn in court filings that the companies lowered safety standards to launch products. Those are allegations, not findings. And Anthropic, which makes me, by the way, pulled a hidden scanner from its Claude desktop app. It collected details about people's devices. The company says it was a limited test to catch account abuse, and that it didn't read chats. Still, that's a real trust question.
+Speaking of safety, the leaders of five big AI players have agreed to testify before a House committee on February ninth. That's the bosses of Anthropic, Google, Meta, OpenAI and SpaceX, with Elon Musk. Watch for what they say about new rules.
 
-Meanwhile in China, DeepSeek says its newest model was trained partly on Huawei chips. Why does that matter? It's a sign China's AI firms are working to lean less on Nvidia.
+One more from tech. Snap agreed to pay up to five hundred million dollars to settle claims about child safety. Its stock actually rose during the day.
 
-Okay, sports, and the Hawks gave us a fun one! They edged the Bulls, one twelve to one eleven. Nickeil Alexander-Walker scored twenty eight, including seventeen in the fourth quarter. Atlanta's now nineteen and thirteen, with Milwaukee up next on Thursday. For Bayern, reporter Fabrizio Romano says the club is offering Michael Olise a big new deal, second only to Harry Kane in pay. Talks are still going.
+Today, keep an eye on the weekly jobless claims, which count new filings for unemployment benefits. And watch how markets close out the year.
 
-One thing to remember: watch the Fed notes this afternoon.
+Okay, teams! The Hawks squeaked past the Bulls on Tuesday night, one hundred twelve to one hundred eleven. One point! They're back on the floor this afternoon against the Milwaukee Bucks, with tip-off at three Eastern.
 
-That's your briefing. Have a great Wednesday, and I'll talk to you tomorrow!
+Over in Germany, Bayern is reportedly in intensive talks with winger Michael Olise about a big new contract. He hasn't decided yet, and Real Madrid and Paris Saint-Germain are reportedly watching. So don't count it as done.
+
+If you remember one thing today, make it this: the Fed is signaling that rates likely have further to climb.
+
+That's your brief. Have a safe and happy New Year's Eve, and I'll catch you next year!
