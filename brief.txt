@@ -1,23 +1,19 @@
-Hey, good morning! It's Thursday, December thirty-first. New Year's Eve! Let's get you caught up before the party starts.
+Hey, good morning! It's Friday, January first, twenty twenty-seven. Happy New Year! Markets are closed for the holiday, so let's catch our breath and look at how the year wrapped up.
 
-Okay, first, the Fed. It released the notes from its December meeting yesterday, and the message was pretty clear. Nearly all officials think more interest rate hikes will likely be appropriate, and they favor doing it gradually. They're still worried inflation could run hotter than expected. In their December projections, they penciled in two to three more hikes for next year.
+Okay, first, stocks ended on a sour note. The S and P five hundred fell about nine tenths of a percent on Thursday. The Dow dropped around four hundred forty points, and the Nasdaq lost one percent. It was a rough week, too. But zoom out, and the year still looks decent. The S and P gained about six percent, the Nasdaq a bit over five, and the Dow three.
 
-So why does that matter? Higher rates make borrowing pricier for homes, cars and businesses.
+So why the gloomy finish? Partly interest rates. Notes from the Federal Reserve's December meeting showed nearly all officials expect more rate hikes this year. And then there's oil. Brent crude, the global price benchmark, jumped nearly six percent during Thursday's trading, to around eighty-nine dollars a barrel. That followed reports that the administration was weighing military options against Iran, after attacks on ships in the Strait of Hormuz, a key route for oil tankers. Watch that one closely, because pricier oil can feed inflation.
 
-And stocks weren't thrilled. The S and P five hundred fell about eight tenths of a percent Wednesday, its third drop in a row. The Dow lost almost five hundred points, and the Nasdaq slid about eight tenths too. Still, zoom out: the S and P is up around seven percent this year, with one trading day left, and that's today.
+Next, trade. President Trump announced a fifteen percent tariff, or import tax, on refined copper, starting today and doubling in twenty twenty-eight. Copper is in wiring, cars and data centers, so higher costs could spread. He also signed a bill banning Chinese vehicles for at least fifteen years.
 
-Alright, AI. Google says an attacker broke into a cloud testing system over Christmas and stole code for two of its Gemini four models. The company says it found no sign that the models were tampered with, or that customer data was accessed. It hasn't said how much code was taken. Meanwhile, cybersecurity stocks rallied yesterday on worries about AI-powered hacking.
+Now, the new year brings new rules. Several states are raising minimum wages today. California goes to seventeen dollars and forty cents an hour, and Michigan hits fifteen. Some states, including Michigan, Washington and New Jersey, are also adding work requirements for certain people on Medicaid, the public health insurance program. Worth watching how many people keep their coverage.
 
-Speaking of safety, the leaders of five big AI players have agreed to testify before a House committee on February ninth. That's the bosses of Anthropic, Google, Meta, OpenAI and SpaceX, with Elon Musk. Watch for what they say about new rules.
+Alright, AI. Elon Musk's AI unit, now called SpaceXSI, opened a test version of its new model, Grok five. The company reports big gains on engineering tasks. But on one independent scorecard, it still trails top models from Anthropic and OpenAI. Its pitch is partly price, so keep an eye on whether that pressures rivals.
 
-One more from tech. Snap agreed to pay up to five hundred million dollars to settle claims about child safety. Its stock actually rose during the day.
+Okay, sports, and it's good news! The Hawks closed out the year by beating the Milwaukee Bucks, one twenty-eight to one eleven. Nickeil Alexander-Walker scored thirty-two points and hit six of seven three-pointers. That's twenty wins in thirty-three games. Nice!
 
-Today, keep an eye on the weekly jobless claims, which count new filings for unemployment benefits. And watch how markets close out the year.
+Over in Germany, Sky Sports Germany reports Bayern Munich is in direct contact with Liverpool about Rio Ngumoha, an eighteen-year-old winger. Nothing's agreed, and Liverpool want to keep him.
 
-Okay, teams! The Hawks squeaked past the Bulls on Tuesday night, one hundred twelve to one hundred eleven. One point! They're back on the floor this afternoon against the Milwaukee Bucks, with tip-off at three Eastern.
+So, one thing to remember: the year finished with a dip, and oil and interest rates are the two things to watch as trading resumes.
 
-Over in Germany, Bayern is reportedly in intensive talks with winger Michael Olise about a big new contract. He hasn't decided yet, and Real Madrid and Paris Saint-Germain are reportedly watching. So don't count it as done.
-
-If you remember one thing today, make it this: the Fed is signaling that rates likely have further to climb.
-
-That's your brief. Have a safe and happy New Year's Eve, and I'll catch you next year!
+That's your briefing. Enjoy the holiday, and I'll talk to you soon!

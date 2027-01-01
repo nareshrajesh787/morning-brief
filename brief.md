@@ -1,20 +1,20 @@
-# Thursday, December 31
+# Friday, January 1
 
-**Remember:** The Fed signals **more rate hikes** ahead.
+**Remember:** **Oil** and **rate hikes** are the early 2027 watch items.
 
 ## 📈 Markets
-- S&P **−0.8%** to **7,331**, third straight drop ([AP](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html))
-- Dow **−493**; S&P still up **7.1%** this year ([AP](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html))
+- S&P **−0.9%** to **7,266** Thursday; **+6.1%** in 2026 ([AP](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html))
+- Dow **−442**, Nasdaq **−1%** to end the year ([AP](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html))
+- Brent up **5.9%** to **$89** intraday on Iran reports ([AP](https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/))
 
 ## 🤖 AI and tech
-- Hackers stole **Gemini 4** code from Google ([BleepingComputer](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/))
-- **5** AI leaders to testify in House **Feb. 9** ([AP](https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/))
-- Snap to pay up to **$500M** over child safety ([Yahoo](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html))
+- SpaceXSI opens **Grok 5** beta ([SiliconANGLE](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/))
 
 ## 💵 Economy and business
-- Fed minutes: nearly all back further, gradual hikes ([Yahoo](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html))
-- December outlook: **2–3** hikes next year ([Yahoo](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html))
+- Copper tariff **15%** starts today, **30%** in 2028 ([Kitco](https://kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import))
+- Minimum wage up: California **$17.40**, Michigan **$15** ([FOX 7](https://www.fox7austin.com/news/new-state-laws-2027))
+- Chinese vehicles banned for at least **15 years** ([AP](https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/))
 
 ## 🏀 ⚽ Teams
-- Hawks beat Bulls **112–111**; Bucks today **3 p.m.** ([ESPN](https://www.espn.com/nba/recap?gameId=401910211))
-- Bayern, Olise in contract talks: report ([Yahoo](https://sports.yahoo.com/soccer/articles/bayern-push-tie-olise-down-111500420.html))
+- Hawks beat Bucks **128–111**, now **20–13** ([WSAU](https://www.1075thegame.com/2026/12/31/hawks-close-out-2026-with-win-extend-bucks-skid/))
+- Bayern contacts Liverpool over winger Ngumoha: report ([Yahoo](https://sports.yahoo.com/soccer/articles/deal-bayern-munich-direct-contact-084200377.html))
