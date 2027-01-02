@@ -1,20 +1,22 @@
-# Friday, January 1
+# Saturday, January 2
 
-**Remember:** **Oil** and **rate hikes** are the early 2027 watch items.
+**Remember:** Watch **oil** when markets reopen **Monday**.
 
 ## 📈 Markets
-- S&P **−0.9%** to **7,266** Thursday; **+6.1%** in 2026 ([AP](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html))
-- Dow **−442**, Nasdaq **−1%** to end the year ([AP](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html))
-- Brent up **5.9%** to **$89** intraday on Iran reports ([AP](https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/))
+- S&P **−0.9%** to **7,266** Thursday; **+6.1%** in 2026 ([CNBC](https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html))
+- Brent settled at **$90.33**, up about **48%** in 2026 ([The National](https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/))
 
 ## 🤖 AI and tech
-- SpaceXSI opens **Grok 5** beta ([SiliconANGLE](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/))
+- NY, Illinois: frontier AI incidents reported within **72 hours** ([Yahoo](https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html))
+- AI hacking fears pause online services for **200+** Italian banks ([Yahoo](https://www.yahoo.com/news/world/articles/italian-banks-face-four-day-171125960.html))
 
 ## 💵 Economy and business
-- Copper tariff **15%** starts today, **30%** in 2028 ([Kitco](https://kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import))
-- Minimum wage up: California **$17.40**, Michigan **$15** ([FOX 7](https://www.fox7austin.com/news/new-state-laws-2027))
-- Chinese vehicles banned for at least **15 years** ([AP](https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/))
+- Jobless claims **188,000**, still historically low ([StockAnalysis](https://stockanalysis.com/news/jobless-claims-december-31-2026/))
+
+## 🌏 World
+- US and Israel launch new strikes on Iran; Iran retaliates ([AP](https://www.clickondetroit.com/news/world/2027/01/02/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/))
+- Iran declares Gulf oil tanker docking ban from today ([The National](https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/))
 
 ## 🏀 ⚽ Teams
-- Hawks beat Bucks **128–111**, now **20–13** ([WSAU](https://www.1075thegame.com/2026/12/31/hawks-close-out-2026-with-win-extend-bucks-skid/))
-- Bayern contacts Liverpool over winger Ngumoha: report ([Yahoo](https://sports.yahoo.com/soccer/articles/deal-bayern-munich-direct-contact-084200377.html))
+- Hawks beat Bucks **128–111** Thursday, now **20–13** ([ESPN](https://www.espn.com.au/nba/game?gameId=401910227))
+- Bayern play Ajax in Nairobi **January 5** ([Yahoo](https://sports.yahoo.com/soccer/articles/fc-bayern-start-2027-080500705.html))
